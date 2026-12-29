@@ -1,0 +1,11 @@
+services:
+  listenintent:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "127.0.0.1:8035:8035"
+    environment:
+      FRONTEND_URL: ${ALLOWED_ORIGINS:-${FRONTEND_URL:-http://localhost:5173}}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
