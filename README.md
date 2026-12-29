@@ -1,6 +1,7 @@
 # Listen Intent
 
-A standalone FastAPI engine for the Learn to Listen runtime widget. It sends a
+A standalone FastAPI engine for `widget-listenintent` in
+`widgets/listenintent`. It sends a
 short French story and learner response together to OpenAI Chat Completions.
 The model identifies the main difficulties and explains its assessment in
 French. Responses may vary. Avoid entering personal information.
